@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koldinghus - Historisk Kongeslot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <svg viewBox="0 0 100 100" class="loading-svg">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#FFD700"/>
+                    <circle cx="50" cy="50" r="15" fill="#8B4513"/>
+                </svg>
+            </div>
+            <h1 class="loading-title">Koldinghus</h1>
+            <p class="loading-subtitle">Fra kongeslot til moderne museum</p>
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animated background particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Floating castle SVG -->
+    <div class="floating-castle">
+        <svg viewBox="0 0 100 100" class="castle-svg">
+            <path d="M20,80 L20,40 L30,40 L30,20 L40,20 L40,40 L50,40 L50,20 L60,20 L60,40 L70,40 L70,20 L80,20 L80,40 L80,80 Z" fill="#8B4513" opacity="0.3"/>
+            <rect x="25" y="15" width="10" height="15" fill="#FFD700" opacity="0.4"/>
+            <rect x="45" y="15" width="10" height="15" fill="#FFD700" opacity="0.4"/>
+            <rect x="65" y="15" width="10" height="15" fill="#FFD700" opacity="0.4"/>
+        </svg>
+    </div>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <div class="title-container">
+                <h1 class="main-title">
+                    <span class="title-word">Kolding</span>
+                    <span class="title-word">hus</span>
+                </h1>
+                <div class="title-decoration">
+                    <svg viewBox="0 0 200 20" class="crown-svg">
+                        <path d="M10,15 L20,5 L30,10 L40,3 L50,8 L60,2 L70,7 L80,1 L90,6 L100,0 L110,5 L120,2 L130,7 L140,4 L150,9 L160,6 L170,11 L180,8 L190,13 L200,10 L200,20 L0,20 Z" fill="#FFD700"/>
+                    </svg>
+                </div>
+            </div>
+            <p class="hero-subtitle">Fra kongeslot til moderne museum</p>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+                <span>Scroll ned</span>
+            </div>
+        </div>
+        <div class="hero-bg-animation"></div>
+    </header>
+
+    <nav class="animated-nav">
+        <div class="container">
+            <div class="nav-brand">
+                <svg viewBox="0 0 50 50" class="nav-logo">
+                    <circle cx="25" cy="25" r="20" fill="none" stroke="#FFD700" stroke-width="2"/>
+                    <path d="M15,25 L25,15 L35,25 L25,35 Z" fill="#FFD700"/>
+                </svg>
+                <span>Koldinghus</span>
+            </div>
+            
+            <!-- Hamburger menu button -->
+            <button class="hamburger-menu" id="hamburger-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#grundlaeggende" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    Grundlæggende
+                </a></li>
+                <li><a href="#historie" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    Historie
+                </a></li>
+                <li><a href="#idag" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    I dag
+                </a></li>
+                <li><a href="#detaljer" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    Detaljer
+                </a></li>
+                <li><a href="#personer" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    Personer
+                </a></li>
+                <li><a href="#oplevelser" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    Oplevelser
+                </a></li>
+                <li><a href="#galleri" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M21,19V5A2,2 0 0,0 19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19M7,15L10,12L13,15L17,10L21,15V19H5V17M5,5H19V12.5L17,10L13,14L10,11L7,14L5,16V5Z"/>
+                    </svg>
+                    Galleri
+                </a></li>
+                <li><a href="#bonusinfo" class="nav-link">
+                    <svg viewBox="0 0 24 24" class="nav-icon">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                    </svg>
+                    Bonusinfo
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="grundlaeggende" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#FFD700"/>
+                    <circle cx="50" cy="50" r="15" fill="#8B4513"/>
+                </svg>
+                <h2>📍 Grundlæggende info</h2>
+            </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <strong>Navn:</strong> Koldinghus
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <strong>Placering:</strong> Midt i Kolding by, ved Slotsøen
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <strong>Bygget:</strong> 1268 af kong Erik Klipping
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <strong>Funktion:</strong> Kongeslot, fæstning, ruin – nu museum
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <strong>Kendetegn:</strong> Det eneste bevarede kongeborg i Jylland
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="historie" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <path d="M20,80 L20,40 L30,40 L30,20 L40,20 L40,40 L50,40 L50,20 L60,20 L60,40 L70,40 L70,20 L80,20 L80,40 L80,80 Z" fill="#8B4513"/>
+                    <rect x="25" y="15" width="10" height="15" fill="#FFD700"/>
+                    <rect x="45" y="15" width="10" height="15" fill="#FFD700"/>
+                    <rect x="65" y="15" width="10" height="15" fill="#FFD700"/>
+                </svg>
+                <h2>🏰 Historie i korte træk</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#FFD700"/>
+                            <text x="10" y="14" text-anchor="middle" font-size="8" fill="#8B4513">12</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>1200-tallet</h3>
+                        <p>Opført som forsvarsborg for at beskytte Danmarks grænse mod syd.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#FFD700"/>
+                            <text x="10" y="14" text-anchor="middle" font-size="8" fill="#8B4513">15</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>1500-1600-tallet</h3>
+                        <p>Udbygget til et pragtfuldt renæssanceslot af Christian 3. og senere Frederik 2.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#FFD700"/>
+                            <text x="10" y="14" text-anchor="middle" font-size="8" fill="#8B4513">16</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>1600-1700-tallet</h3>
+                        <p>Kongeslot, brugt som bolig og til hoffester.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#FF6B6B"/>
+                            <text x="10" y="14" text-anchor="middle" font-size="8" fill="white">18</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>1808</h3>
+                        <p>Store brand → Spanske soldater under Napoleonskrigene lavede mad indendørs → borgen blev en ruin.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#FFD700"/>
+                            <text x="10" y="14" text-anchor="middle" font-size="8" fill="#8B4513">19</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>1800-1900-tallet</h3>
+                        <p>Stod som ruin i mange år, blev et romantisk symbol på Danmarks historie.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#4ECDC4"/>
+                            <text x="10" y="14" text-anchor="middle" font-size="8" fill="white">R</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Restaurering</h3>
+                        <p>I 1890'erne begyndte genopbygning, men først i 1970'erne–1990'erne blev Koldinghus genopført som vi kender det i dag.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="idag" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="40" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#4ECDC4"/>
+                    <circle cx="50" cy="50" r="20" fill="#FFD700" opacity="0.3"/>
+                </svg>
+                <h2>🎨 I dag</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Museum</h3>
+                    <p>Del af Museerne i Kolding.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Udstillinger</h3>
+                    <p>Historiske samlinger, kunst, midlertidige særudstillinger.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Kongelig forbindelse</h3>
+                    <p>Dronning Margrethe har selv været med til at designe udstillinger.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Events</h3>
+                    <p>Bruges til bryllupper, koncerter og officielle begivenheder.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="detaljer" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#FF6B6B"/>
+                    <circle cx="50" cy="50" r="15" fill="#FFD700"/>
+                    <circle cx="50" cy="50" r="5" fill="#4ECDC4"/>
+                </svg>
+                <h2>🌟 Sjove detaljer & anekdoter</h2>
+            </div>
+            <div class="details-container">
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Koldinghus blev kaldt "Kongernes slot" – mange konger boede og regerede derfra.</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Branden i 1808 blev så voldsom, at dele af byen også blev ramt.</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Slotsøen har tidligere været brugt til fiskeri og isskæring.</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Ruinen inspirerede kunstnere i 1800-tallet – fordi man syntes ruiner var romantiske.</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>I dag kan man stadig se forskellen mellem gamle ruiner og moderne arkitektur, der er blandet i restaureringen.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="personer" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#8B4513"/>
+                    <circle cx="50" cy="50" r="20" fill="#FFD700"/>
+                    <circle cx="50" cy="50" r="10" fill="#4ECDC4"/>
+                </svg>
+                <h2>👑 Kendte personer knyttet til Koldinghus</h2>
+            </div>
+            <div class="persons-container">
+                <div class="person-card">
+                    <div class="person-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" fill="#FFD700"/>
+                            <circle cx="50" cy="35" r="15" fill="#8B4513"/>
+                            <path d="M20,80 Q50,60 80,80" fill="#8B4513"/>
+                        </svg>
+                    </div>
+                    <h3>Kong Christian 3.</h3>
+                    <p>Brugte Koldinghus som residens.</p>
+                </div>
+                <div class="person-card">
+                    <div class="person-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" fill="#FFD700"/>
+                            <circle cx="50" cy="35" r="15" fill="#8B4513"/>
+                            <path d="M20,80 Q50,60 80,80" fill="#8B4513"/>
+                        </svg>
+                    </div>
+                    <h3>Frederik 4. og Christian 7.</h3>
+                    <p>Havde hoffester på slottet.</p>
+                </div>
+                <div class="person-card">
+                    <div class="person-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" fill="#FFD700"/>
+                            <circle cx="50" cy="35" r="15" fill="#8B4513"/>
+                            <path d="M20,80 Q50,60 80,80" fill="#8B4513"/>
+                        </svg>
+                    </div>
+                    <h3>Dronning Margrethe</h3>
+                    <p>Moderne rolle som designer af udstillinger.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="oplevelser" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#4ECDC4"/>
+                    <circle cx="50" cy="50" r="25" fill="#FFD700" opacity="0.3"/>
+                    <circle cx="50" cy="50" r="15" fill="#FF6B6B" opacity="0.5"/>
+                </svg>
+                <h2>📸 Oplevelser for besøgende</h2>
+            </div>
+            <div class="experiences-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Udsigtstårn</h3>
+                    <p>Panorama over Kolding by og fjord.</p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Interaktive udstillinger</h3>
+                    <p>Om kongemagt, krige og renæssancen.</p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Guidede ture</h3>
+                    <p>Børneaktiviteter og historiefortælling.</p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <h3>Arkitektur</h3>
+                    <p>Samspillet mellem de gamle ruiner og moderne byggeri.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galleri" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#94D2BD"/>
+                    <circle cx="50" cy="50" r="18" fill="#FFD700" opacity="0.4"/>
+                </svg>
+                <h2>🖼️ Galleri</h2>
+            </div>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="images/2560px-Koldinghus_set_fra_vejen.jpg" alt="Koldinghus set udefra" loading="lazy">
+                    <figcaption>Koldinghus set fra vejen</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/images.jpg" alt="Interiør på Koldinghus" loading="lazy">
+                    <figcaption>Interiør og udstillinger</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="bonusinfo" class="animated-section">
+            <div class="section-header">
+                <svg viewBox="0 0 100 100" class="section-icon">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+                    <path d="M30,50 L50,30 L70,50 L50,70 Z" fill="#FF6B6B"/>
+                    <circle cx="50" cy="50" r="30" fill="#4ECDC4" opacity="0.3"/>
+                    <circle cx="50" cy="50" r="20" fill="#FFD700" opacity="0.5"/>
+                    <circle cx="50" cy="50" r="10" fill="#8B4513"/>
+                </svg>
+                <h2>🎁 Bonusinfo</h2>
+            </div>
+            <div class="bonus-container">
+                <div class="bonus-card">
+                    <div class="bonus-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Koldinghus er en del af UNESCO's program "World Heritage Tentative List" sammen med andre danske slotte (dog ikke optaget endnu).</p>
+                </div>
+                <div class="bonus-card">
+                    <div class="bonus-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Slottet har fungeret som krigsfangelejr under Napoleonskrigene.</p>
+                </div>
+                <div class="bonus-card">
+                    <div class="bonus-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Er kendt for sine modige restaureringsløsninger – fx moderne træ og glas sammen med ruinerne.</p>
+                </div>
+                <div class="bonus-card">
+                    <div class="bonus-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                    </div>
+                    <p>Slotsøen bruges i dag til kajak, paddleboard og gåture.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="animated-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 50 50" class="footer-svg">
+                        <circle cx="25" cy="25" r="20" fill="none" stroke="#FFD700" stroke-width="2"/>
+                        <path d="M15,25 L25,15 L35,25 L25,35 Z" fill="#FFD700"/>
+                    </svg>
+                    <span>Koldinghus</span>
+                </div>
+                
+                <div class="kahoot-section">
+                    <h3>🎯 Test din viden om Koldinghus!</h3>
+                    <p>Tag vores Kahoot-quiz og se hvor meget du ved om Danmarks eneste bevarede kongeborg</p>
+                    <a href="https://play.kahoot.it/v2/?quizId=635906d6-c034-4b1b-8937-6098a47d5137&hostId=13da3913-aea5-42a8-b563-728c2aa5f4c6" target="_blank" class="kahoot-button">
+                        <svg viewBox="0 0 24 24" class="kahoot-icon">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                        </svg>
+                        Spil Kahoot Quiz
+                    </a>
+                </div>
+                
+                <p>&copy; 2025 Koldinghus website | Lavet af <a href="https://github.com/BareMelon" target="_blank">Gustav</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated sections
+        document.querySelectorAll('.animated-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Animate cards on scroll
+        document.querySelectorAll('.info-card, .timeline-item, .feature-card, .detail-card, .person-card, .experience-card, .bonus-card, .gallery-item').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Parallax effect for floating castle
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const castle = document.querySelector('.floating-castle');
+            if (castle) {
+                castle.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Add hover effects to navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-2px)';
+                this.style.boxShadow = '0 4px 8px rgba(0,0,0,0.2)';
+            });
+            
+            link.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+        });
+
+        // Animate particles
+        document.querySelectorAll('.particle').forEach((particle, index) => {
+            particle.style.animationDelay = `${index * 0.5}s`;
+        });
+
+        // Loading screen
+        window.addEventListener('load', function() {
+            const loadingScreen = document.getElementById('loading-screen');
+            setTimeout(() => {
+                loadingScreen.style.opacity = '0';
+                setTimeout(() => {
+                    loadingScreen.style.display = 'none';
+                }, 500);
+            }, 1500); // Show loading for at least 1.5 seconds
+        });
+
+        // Hamburger menu toggle
+        const hamburgerMenu = document.getElementById('hamburger-menu');
+        const navMenu = document.getElementById('nav-menu');
+        
+        hamburgerMenu.addEventListener('click', function() {
+            hamburgerMenu.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                hamburgerMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
